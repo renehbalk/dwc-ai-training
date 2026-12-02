@@ -1,5 +1,9 @@
 rem ' msgbox & prompt
 
+rem adding a comment we want to keep in the code to test git diff
+rem Testing
+
+
 sysgui = unt
 open (sysgui)"X0"
 sysgui! = bbjapi().getSysGui()
