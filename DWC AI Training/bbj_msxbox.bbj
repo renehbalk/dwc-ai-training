@@ -1,10 +1,4 @@
 rem ' msgbox & prompt
-
-rem adding a comment we want to keep in the code to test git diff
-rem Testing
-rem Testing another comment line
-
-
 sysgui = unt
 open (sysgui)"X0"
 sysgui! = bbjapi().getSysGui()
