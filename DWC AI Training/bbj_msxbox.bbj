@@ -1,5 +1,6 @@
 rem ' msgbox & prompt
 rem 1. Adding comment
+rem 2. Adding next line
 sysgui = unt
 open (sysgui)"X0"
 sysgui! = bbjapi().getSysGui()
